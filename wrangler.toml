@@ -1,0 +1,12 @@
+name = "tracker-wallet-mcp"
+main = "index.js"
+compatibility_date = "2026-12-26"
+
+[vars]
+MCP_SERVER_NAME = "onchain-hl-mcp"
+MCP_SERVER_VERSION = "1.0.0"
+MCP_PROTOCOL_VERSION = "2024-11-05"
+
+[[kv_namespaces]]
+binding = "ONCHAIN_CACHE"
+id = "cb421b908d4c480993debf5e08065b38"
